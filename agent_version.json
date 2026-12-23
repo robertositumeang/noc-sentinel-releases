@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/v1.0.0/noc-sentinel-pc-agent.zip",
+  "sha256": "b2077beaae60f6f241a21c29ae023d74a9cd1c731cb9b269666da3244a919c82",
+  "changelog": "Rilis perdana NOC Sentinel Android & PC Agent multi-konsorsium (ZTE, Fiberhome, Huawei) dengan Setup Wizard 3 vendor dan auto-update GitHub.",
+  "minPython": "3.10",
+  "protectedPaths": [
+    "consortium_config.json",
+    "pc_agent/consortium_config.json",
+    "config.json",
+    ".env"
+  ]
+}

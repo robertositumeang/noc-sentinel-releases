@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/v1.0.0/noc-sentinel-v1.0.0.apk",
+  "changelog": "Rilis perdana NOC Sentinel Android & PC Agent multi-konsorsium (ZTE, Fiberhome, Huawei) dengan Setup Wizard 3 vendor dan auto-update GitHub.",
+  "forceUpdate": false
+}
