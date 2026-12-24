@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "releaseTag": "kso-v1.0.3",
+  "releaseTag": "kso-v1.1.0",
   "components": {
     "core": {
-      "version": "1.0.3",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.3/kso-core.zip",
-      "sha256": "b6c5b6abf9d42a8ed951555bedefaf06f8e5858bf2b1eebd500a2fcece5b8989",
-      "changelog": "Bot Telegram terpadu KSO v1.0.0 (BAKTI OSS auto-identity, DPAPI vault, silent updater)."
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.1.0/kso-core.zip",
+      "sha256": "a51e4584520f65d1f9b39dff766cfe36b0d8c3c156659b6cf247035fc5809349",
+      "changelog": "Bot Telegram terpadu KSO v1.1.0 (full port Sentinel + Capture + live alarm/NE monitor + Massive Detector + dashboard putih Retina 2x + scheduler + lifecycle)."
     },
     "vendor-zte": {
-      "version": "1.0.3",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.3/vendor-zte.zip",
-      "sha256": "22306ee01745432dcb234719fb9a1e2625c9c05ffe0888be846e1dd76115f31b",
-      "changelog": "Paket logic modular vendor ZTE (NMS, VSAT, POWER)."
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.1.0/vendor-zte.zip",
+      "sha256": "35b6bc78a7cb4157c985680be711331080b2e66dbcc5cc39413c15f764d059b6",
+      "changelog": "Paket logic live modular vendor ZTE v1.1.0 (monitor NE/alarm, capture NMS/VSAT/POWER, treatment/reboot)."
     },
     "vendor-fiberhome": {
-      "version": "1.0.3",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.3/vendor-fiberhome.zip",
-      "sha256": "c29e655979440f7111b14862def9aee64284c6b6358e2879e682f029aadae66f",
-      "changelog": "Paket logic modular vendor Fiberhome (NMS, VSAT, POWER)."
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.1.0/vendor-fiberhome.zip",
+      "sha256": "1ac452a1f102774e5110d4252a4fc714d8c9294868bdbff84b319ba9a7a71031",
+      "changelog": "Paket logic live modular vendor Fiberhome v1.1.0 (monitor NE/alarm, capture NMS/VSAT/POWER, treatment/reboot)."
     },
     "vendor-huawei": {
-      "version": "1.0.3",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.3/vendor-huawei.zip",
-      "sha256": "9c623da603a10563b4a8aedd5b43b315ec84551649a8fe17a26f3c869ae71493",
-      "changelog": "Paket logic modular vendor Huawei (NMS, VSAT, POWER)."
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.1.0/vendor-huawei.zip",
+      "sha256": "ec685470b1a29b3e9f753e83eefcdae06bf7e31b1f5c30670713798890f84af3",
+      "changelog": "Paket logic live modular vendor Huawei v1.1.0 (monitor NE/alarm, capture NMS/VSAT/POWER, treatment/reboot)."
     }
   }
 }
