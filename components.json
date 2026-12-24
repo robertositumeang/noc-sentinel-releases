@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "releaseTag": "kso-v1.0.0",
+  "releaseTag": "kso-v1.0.1",
   "components": {
     "core": {
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.0/kso-core.zip",
-      "sha256": "1d33c2d123e81c3ca45efeca655bec798a723c89ce1ea8552e25190bd1331d76",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.1/kso-core.zip",
+      "sha256": "9ba099275e08d4082567d2c0aa791c06ccceb86cf2e24d3022ccac144da35ff9",
       "changelog": "Bot Telegram terpadu KSO v1.0.0 (BAKTI OSS auto-identity, DPAPI vault, silent updater)."
     },
     "vendor-zte": {
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.0/vendor-zte.zip",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.1/vendor-zte.zip",
       "sha256": "22306ee01745432dcb234719fb9a1e2625c9c05ffe0888be846e1dd76115f31b",
       "changelog": "Paket logic modular vendor ZTE (NMS, VSAT, POWER)."
     },
     "vendor-fiberhome": {
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.0/vendor-fiberhome.zip",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.1/vendor-fiberhome.zip",
       "sha256": "c29e655979440f7111b14862def9aee64284c6b6358e2879e682f029aadae66f",
       "changelog": "Paket logic modular vendor Fiberhome (NMS, VSAT, POWER)."
     },
     "vendor-huawei": {
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.0/vendor-huawei.zip",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.0.1/vendor-huawei.zip",
       "sha256": "9c623da603a10563b4a8aedd5b43b315ec84551649a8fe17a26f3c869ae71493",
       "changelog": "Paket logic modular vendor Huawei (NMS, VSAT, POWER)."
     }
