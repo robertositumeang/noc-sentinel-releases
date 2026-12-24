@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "releaseTag": "kso-v1.3.0",
+  "releaseTag": "kso-v1.4.0",
   "components": {
     "core": {
-      "version": "1.3.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.3.0/kso-core.zip",
-      "sha256": "c8d78bf0cd2e67f1e7be2a38a958049091690b8a5192b7f111846d884fc0779e",
-      "changelog": "Bot Telegram terpadu KSO v1.3.0 (SETUP_BOT.bat, auto-deteksi nama KSO dari BAKTI OSS, runtime bundle RAM-only, dan AST obfuscation + sourceless .pyc)."
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.4.0/kso-core.zip",
+      "sha256": "4f74e1b9e6c7f0e2f98fb4469c0989be497a2caf905f5fd8343462047f9abd97",
+      "changelog": "Bot Telegram terpadu KSO v1.4.0 (proteksi 3 lapis: Cython .pyd inti, modul operasional AES-256-GCM .kso RAM-only tanpa key statis, dan selector/template server-side Cloudflare Worker)."
     },
     "vendor-zte": {
-      "version": "1.3.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.3.0/vendor-zte.zip",
-      "sha256": "13a4581b22d2efd292fe5b120b6d79d7185efdf4ead08cb2f083c4b43263fd5c",
-      "changelog": "Paket logic live terproteksi vendor ZTE v1.3.0 (sourceless .pyc)."
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.4.0/vendor-zte.zip",
+      "sha256": "e872ed279dd3fa5632649b0168bf886e4fd2c83661b8cd4c86eb71ba0a50b46f",
+      "changelog": "Paket logic live terenkripsi AES-256-GCM (.kso) vendor ZTE v1.4.0."
     },
     "vendor-fiberhome": {
-      "version": "1.3.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.3.0/vendor-fiberhome.zip",
-      "sha256": "0ab69d93869554fad56768d59281204336f49ed0053c7a6f7f671e9d7a647af5",
-      "changelog": "Paket logic live terproteksi vendor Fiberhome v1.3.0 (sourceless .pyc)."
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.4.0/vendor-fiberhome.zip",
+      "sha256": "09ba13a67dfa2930ce604aabc4d72d476c65c16f1e517e47b9fb308a21d2d15b",
+      "changelog": "Paket logic live terenkripsi AES-256-GCM (.kso) vendor Fiberhome v1.4.0."
     },
     "vendor-huawei": {
-      "version": "1.3.0",
-      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.3.0/vendor-huawei.zip",
-      "sha256": "11b7810cc94427c8372400bf55c8d6c10e7a9a43bfe80baf1b89e3eee97a0c24",
-      "changelog": "Paket logic live terproteksi vendor Huawei v1.3.0 (sourceless .pyc)."
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/robertositumeang/noc-sentinel-releases/releases/download/kso-v1.4.0/vendor-huawei.zip",
+      "sha256": "bff094f226da02eee6299b70ad42b2251b57f7b42d5683a4130e738879f9774e",
+      "changelog": "Paket logic live terenkripsi AES-256-GCM (.kso) vendor Huawei v1.4.0."
     }
   }
 }
